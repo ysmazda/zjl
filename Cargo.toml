@@ -1,0 +1,21 @@
+[package]
+name = "zjl"
+version = "0.1.0"
+edition = "2021"
+description = "zcat + jq + less: decompress, pretty-print, and page compressed JSON files"
+
+[[bin]]
+name = "zjl"
+path = "src/main.rs"
+
+[dependencies]
+anyhow = "1"
+clap = { version = "4", features = ["derive"] }
+colored_json = "4"
+flate2 = "1"
+serde_json = "1"
+xz2 = "0.1"
+zstd = "0.13"
+
+[dev-dependencies]
+tempfile = "3"
